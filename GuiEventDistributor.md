@@ -1,5 +1,7 @@
 The GuiEventDistributor registers the global events from the Factorio API and distributes each event to the specific element. 
 
+<details>
+<summary>All events...</summary>
 ```Lua
 Events.on_event(defines.events.on_gui_click, function (e) on_gui_click(e) end)
 Events.on_event(defines.events.on_gui_elem_changed, function (e) on_gui_elem_changed(e) end)
@@ -16,6 +18,7 @@ Events.on_event(defines.events.on_gui_switch_state_changed, function (e) on_gui_
 Events.on_event(defines.events.on_gui_hover, function (e) on_gui_hover(e) end)
 Events.on_event(defines.events.on_gui_leave, function (e) on_gui_leave(e) end)
 ```
+</details>
 
 ## Basic usage
 
