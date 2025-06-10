@@ -1,3 +1,3 @@
 Welcome to the Kux-GuiLib wiki!
 
-- KuxXaml™
+- [KuxXaml™](https://github.com/kuxynator/Kux-GuiLib/wiki/KuxXaml)
