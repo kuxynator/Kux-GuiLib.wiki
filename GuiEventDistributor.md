@@ -46,3 +46,16 @@ The low level API definion of the button would be like
     }
 }
 ```
+Event attributes can be used in short form __*on_action*___ 
+- on_gui_click → on_click 
+- on_gui_selected_tab_changed → on_changed
+
+Supported actions: click, changed, confirmed, opened, closed, hover, leave
+
+For rapid development, event handlers can be auto-bound via naming convention (__*element_event*__).
+However, for better maintainability, it's recommended to bind handlers explicitly.
+- "myButton" on_click → myButton_clicked
+- "myTab" on_gui_selected_tab_changed | on_changed → myTab_changed
+
+For consistency, you may use past-tense verbs:  
+clicked, changed, confirmed, opened, closed, hovered, leaved
