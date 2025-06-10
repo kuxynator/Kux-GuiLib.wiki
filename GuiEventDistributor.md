@@ -1,22 +1,23 @@
 The GuiEventDistributor registers the global events from the Factorio API and distributes each event to the specific element. 
 
 <details>
-<summary>All events...</summary>
-```Lua
-Events.on_event(defines.events.on_gui_click, function (e) on_gui_click(e) end)
-Events.on_event(defines.events.on_gui_elem_changed, function (e) on_gui_elem_changed(e) end)
-Events.on_event(defines.events.on_gui_checked_state_changed, function (e) on_gui_checked_state_changed(e) end)
-Events.on_event(defines.events.on_gui_selection_state_changed, function (e) on_gui_selection_state_changed(e) end)
-Events.on_event(defines.events.on_gui_text_changed, function (e) on_gui_text_changed(e) end)
-Events.on_event(defines.events.on_gui_value_changed, function (e) on_gui_value_changed(e) end)
-Events.on_event(defines.events.on_gui_location_changed, function (e) on_gui_location_changed(e) end)
-Events.on_event(defines.events.on_gui_confirmed, function (e) on_gui_confirmed(e) end)
-Events.on_event(defines.events.on_gui_opened, function (e) on_gui_opened(e) end)
-Events.on_event(defines.events.on_gui_closed, function (e) on_gui_closed(e) end)
-Events.on_event(defines.events.on_gui_selected_tab_changed, function (e) on_gui_selected_tab_changed(e) end)
-Events.on_event(defines.events.on_gui_switch_state_changed, function (e) on_gui_switch_state_changed(e) end)
-Events.on_event(defines.events.on_gui_hover, function (e) on_gui_hover(e) end)
-Events.on_event(defines.events.on_gui_leave, function (e) on_gui_leave(e) end)
+<summary>internaly registered Factorio API events </summary>
+
+```
+script.on_event(defines.events.on_gui_click, function (e) on_gui_click(e) end)
+script.on_event(defines.events.on_gui_elem_changed, function (e) on_gui_elem_changed(e) end)
+script.on_event(defines.events.on_gui_checked_state_changed, function (e) on_gui_checked_state_changed(e) end)
+script.on_event(defines.events.on_gui_selection_state_changed, function (e) on_gui_selection_state_changed(e) end)
+script.on_event(defines.events.on_gui_text_changed, function (e) on_gui_text_changed(e) end)
+script.on_event(defines.events.on_gui_value_changed, function (e) on_gui_value_changed(e) end)
+script.on_event(defines.events.on_gui_location_changed, function (e) on_gui_location_changed(e) end)
+script.on_event(defines.events.on_gui_confirmed, function (e) on_gui_confirmed(e) end)
+script.on_event(defines.events.on_gui_opened, function (e) on_gui_opened(e) end)
+script.on_event(defines.events.on_gui_closed, function (e) on_gui_closed(e) end)
+script.on_event(defines.events.on_gui_selected_tab_changed, function (e) on_gui_selected_tab_changed(e) end)
+script.on_event(defines.events.on_gui_switch_state_changed, function (e) on_gui_switch_state_changed(e) end)
+script.on_event(defines.events.on_gui_hover, function (e) on_gui_hover(e) end)
+script.on_event(defines.events.on_gui_leave, function (e) on_gui_leave(e) end)
 ```
 </details>
 
