@@ -27,6 +27,10 @@ emptywidget | An empty element that just exists. The root GUI elements screen 
 tabbedpane | A collection of tabs and their contents. Relevant event: on_gui_selected_tab_changed ["tabbed-pane"]
 tab | A tab for use in a tabbed-pane.
 switch | A switch with three possible states. Can have labels attached to either side. Relevant event: on_gui_switch_state_changed
+| | |
+window | A complete definition for a top-level window
+dialog | A complete definition for a top-level dialog
+stack | A flow with `direction="vertical"` by default
 
 "button"	
 A clickable element. Relevant event: [on_gui_click](https://lua-api.factorio.com/latest/events.html#on_gui_click)
