@@ -30,11 +30,11 @@ add | add element definition directly to the gui (as LuaGuiELement.add would do 
 			"local eb = KuxGuiLib.require.GuiBuilder.ElementBuilder",
 			"local createView, createPart, add, eventof = eb.createView, eb.createPart, eb.add, eb.eventof",
 			"local button, camera, checkbox, chooseelembutton, dropdown, emptywidget, entitypreview, flow",
-			"	= eb.button, eb.camera, eb.checkbox, eb.chooseelembutton, eb.dropdown, eb.emptywidget, eb.entitypreview, eb.flow",
+			"\t= eb.button, eb.camera, eb.checkbox, eb.chooseelembutton, eb.dropdown, eb.emptywidget, eb.entitypreview, eb.flow",
 			"local frame, label, line, listbox, minimap, progressbar, radiobutton, scrollpane, slider",
-			"	= eb.frame, eb.label, eb.line, eb.listbox, eb.minimap, eb.progressbar, eb.radiobutton, eb.scrollpane, eb.slider",
+			"\t= eb.frame, eb.label, eb.line, eb.listbox, eb.minimap, eb.progressbar, eb.radiobutton, eb.scrollpane, eb.slider",
 			"local sprite, spritebutton, switch, tab, tabbedpane, table, textbox, textfield",
-			"	= eb.sprite, eb.spritebutton, eb.switch, eb.tab, eb.tabbedpane, eb.table, eb.textbox, eb.textfield",
+			"\t= eb.sprite, eb.spritebutton, eb.switch, eb.tab, eb.tabbedpane, eb.table, eb.textbox, eb.textfield",
 			"local window, dialog, stack = eb.window, eb.dialog, eb.stack"
 		],
 		"description": ""
