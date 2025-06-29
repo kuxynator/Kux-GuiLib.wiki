@@ -33,3 +33,7 @@ on_gui_selected_tab_changed | _changed | on_gui_selected_tab_changed, on_changed
 on_gui_switch_state_changed | _changed | on_gui_switch_state_changed, on_changed
 on_gui_hover | _hover | on_gui_hover, on_hover
 on_gui_leave | _leave | on_gui_leave, on_leave
+
+### Strict mode
+
+if the “Strict” mode has been activated, all events must be declared with their full name. no more magic but faster.
